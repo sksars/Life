@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sumit Atariya | Official</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800;900&family=Oswald:wght@500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Outfit',sans-serif;background:#f4f5f7;color:#111;overflow-x:hidden}
+:root{--red:#e32636;--dark:#111;--gray:#777}
+.background{position:fixed;inset:0;z-index:-1;background:radial-gradient(circle at 10% 10%,#ffe1e3 0,transparent 35%),radial-gradient(circle at 90% 80%,#e1e7f0 0,transparent 35%),#f7f8fa}
+header{height:65px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ddd;background:#ffffffc9;backdrop-filter:blur(15px);position:sticky;top:0;z-index:10}
+.logo{font-family:Orbitron;font-weight:900;font-size:19px}
+.logo span{color:var(--red)}
+.menu{font-size:11px;letter-spacing:2px;font-weight:800;color:#555}
+.hero{min-height:calc(100svh - 65px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:25px 18px 35px}
+.photo-wrap{width:145px;height:145px;position:relative;display:grid;place-items:center;margin-bottom:20px}
+.photo-wrap:before{content:"";position:absolute;inset:-8px;border-radius:50%;border:2px dashed var(--red);animation:rotate 12s linear infinite}
+.photo-wrap:after{content:"";position:absolute;inset:-15px;border-radius:50%;border:1px solid #ddd}
+.photo{width:135px;height:135px;border-radius:50%;object-fit:cover;border:5px solid white;box-shadow:0 12px 35px #0003;background:#ddd}
+@keyframes rotate{to{transform:rotate(360deg)}}
+.tag{background:#fff0f1;color:var(--red);border:1px solid #ffd0d4;border-radius:30px;padding:7px 15px;font-size:10px;font-weight:800;letter-spacing:2px;margin-bottom:13px}
+h1{font-family:Oswald,sans-serif;font-size:clamp(38px,10vw,65px);line-height:1.05;letter-spacing:1px}
+h1 span{color:var(--red)}
+.subtitle{font-family:Orbitron;font-size:10px;letter-spacing:3px;color:#777;margin-top:12px}
+.bio{max-width:340px;color:#666;font-size:14px;line-height:1.7;margin:17px auto}
+.quote{font-family:Oswald;font-size:19px;letter-spacing:2px;margin:4px 0 20px}
+.quote span{color:var(--red)}
+.socials{width:100%;max-width:370px;display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.social{background:linear-gradient(145deg,#fff,#f8f8fa);border:1px solid #e8e8ed;border-radius:18px;padding:18px 12px;text-decoration:none;color:#111;box-shadow:0 10px 25px rgba(0,0,0,.09),0 3px 8px rgba(0,0,0,.04),inset 0 1px 0 #fff;transition:all .35s ease;position:relative;overflow:hidden}
+.social:before{content:"";position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(110deg,transparent,rgba(255,255,255,.8),transparent);transition:.6s}
+.social:hover:before{left:100%}
+.social:hover{transform:translateY(-8px) scale(1.02);border-color:#ffb5bc;box-shadow:0 18px 35px rgba(0,0,0,.14),0 8px 20px rgba(227,38,54,.16),0 0 18px rgba(227,38,54,.10)}
+.social-logo{width:48px;height:48px;object-fit:contain;display:block;margin:0 auto 10px;transition:transform .35s ease,filter .35s ease;filter:drop-shadow(0 5px 5px rgba(0,0,0,.15))}
+.social:hover .social-logo{transform:scale(1.15) rotate(-5deg);filter:drop-shadow(0 7px 9px rgba(227,38,54,.25))}
+.social b{font-size:13px;display:block;letter-spacing:1px}
+.social small{font-size:10px;color:#888;display:block;margin-top:4px}
+.stats{display:flex;gap:28px;margin-top:25px}
+.stat strong{font-family:Orbitron;font-size:17px}
+.stat small{display:block;color:#888;font-size:9px;letter-spacing:1px;margin-top:4px}
+.scroll{margin-top:24px;color:#aaa;font-size:10px;letter-spacing:3px}
+.scroll span{display:block;color:var(--red);font-size:20px;animation:down 1.3s infinite}
+@keyframes down{50%{transform:translateY(7px)}}
+.about{padding:65px 22px;text-align:center;background:#fff;border-top:1px solid #eee}
+.section-tag{color:var(--red);font-size:10px;font-weight:800;letter-spacing:3px}
+.about h2{font-family:Oswald;font-size:35px;margin:12px 0}
+.about h2 span{color:var(--red)}
+.about p{max-width:500px;margin:auto;color:#777;line-height:1.8;font-size:14px}
+.signature{margin:28px auto 0;display:inline-block;padding:12px 24px;border:1px solid #ddd;border-radius:8px;font-family:Orbitron;font-size:11px;letter-spacing:2px;box-shadow:0 8px 20px #0000000c}
+footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:11px;letter-spacing:1px}
+footer span{color:#ff4656}
+.reveal{opacity:0;transform:translateY(25px);transition:.8s}
+.reveal.show{opacity:1;transform:translateY(0)}
+@media(max-height:740px){.hero{padding-top:15px;padding-bottom:20px}.photo-wrap{width:115px;height:115px;margin-bottom:15px}.photo{width:105px;height:105px}.bio{margin:10px auto}.stats{margin-top:17px}.scroll{margin-top:14px}}
+@media(max-width:360px){.socials{gap:10px}.social{padding:14px 8px}.social-logo{width:42px;height:42px}.stats{gap:20px}}
+</style>
+</head>
+<body>
+<div class="background"></div>
+<header><div class="logo">SK<span>.</span></div><div class="menu">OFFICIAL PROFILE</div></header>
+<main>
+<section class="hero">
+<div class="photo-wrap reveal"><img src="profile.jpg" class="photo" alt="Sumit Atariya"></div>
+<div class="tag reveal">✦ THE ORIGINAL ONE ✦</div>
+<h1 class="reveal">SUMIT <span>ATARIYA</span></h1>
+<div class="subtitle reveal">NOT PERFECT • JUST DIFFERENT</div>
+<p class="bio reveal">I don't follow the crowd. I create my own path. Silent moves, strong mindset, unlimited dreams.</p>
+<div class="quote reveal">MY LIFE. <span>MY RULES.</span></div>
+<div class="socials reveal">
+<a class="social" href="https://instagram.com/nightly_anime" target="_blank" rel="noopener noreferrer">
+<img class="social-logo" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram Logo">
+<b>INSTAGRAM</b><small>@nightly_anime</small>
+</a>
+<a class="social" href="https://youtube.com/@nightyanime" target="_blank" rel="noopener noreferrer">
+<img class="social-logo" src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" alt="YouTube Logo">
+<b>YOUTUBE</b><small>NightyAnime</small>
+</a>
+</div>
+<div class="stats reveal">
+<div class="stat"><strong>01</strong><small>ORIGINAL</small></div>
+<div class="stat"><strong>∞</strong><small>AMBITION</small></div>
+<div class="stat"><strong>24/7</strong><small>FOCUSED</small></div>
+</div>
+<div class="scroll">SCROLL TO EXPLORE<span>↓</span></div>
+</section>
+<section class="about reveal">
+<div class="section-tag">BEHIND THE NAME</div>
+<h2>MY <span>IDENTITY</span></h2>
+<p>I believe in actions, not announcements. No competition with anyone. Every day is a new chance to become better than yesterday.</p>
+<div class="signature">SUMIT ATARIYA</div>
+</section>
+</main>
+<footer>© 2026 SUMIT ATARIYA · <span>STAY DIFFERENT.</span></footer>
+<script>
+const observer = new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){entry.target.classList.add('show');}
+ });
+},{threshold:0.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
